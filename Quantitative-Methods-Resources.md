@@ -1,6 +1,6 @@
 # Links
 
-* [[Reproducibility|Reproducible Research]]
+* [[Reproducible Research|Reproducibility]]
 * [[Data_Processing|Data Processing and Wrangling]]
 * [[Data_Viz|Data Visualization]]
 * [[Statistics|Statistics]]
