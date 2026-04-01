@@ -1,6 +1,6 @@
 # Pathways
 
-* Reproducibility
+* [[Reproducibility|Reproducible Research]]
 * Data Processing and Wrangling
 * Data Visualization
 * Statistics
