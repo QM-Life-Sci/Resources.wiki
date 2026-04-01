@@ -1,7 +1,7 @@
 # Resources for...
 
-* [[Reproducible Research|Reproducibility]]
-* [[Data Processing and Wrangling|Data_Processing]]
+* [[Reproducible Research]]
+* [[Data Processing and Wrangling]]
 * [[Data Visualization]]
-* [[Statistics|Statistics]]
-* [[Advanced_Topics|Advanced Markdown (manuscripts, presentations, websites, CVs)]]
+* [[Statistics]]
+* [[Advanced Markdown (manuscripts, presentations, websites, CVs)]]
