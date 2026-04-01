@@ -1,7 +1,7 @@
 # Pathways
 
 * [[Reproducibility|Reproducible Research]]
-* Data Processing and Wrangling
-* Data Visualization
-* Statistics
-* Advanced Markdown (manuscripts, presentations, websites, CVs)
+* [[Data_Processing|Data Processing and Wrangling]]
+* [[Data_Viz|Data Visualization]]
+* [[Statistics|Statistics]]
+* [[Advanced_Topics|Advanced Markdown (manuscripts, presentations, websites, CVs)]]
