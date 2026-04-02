@@ -16,6 +16,19 @@
 * _Modern Applied Statistics with S_ (Venables and Ripley 2003; 4th edition. Springer, New York.)
 * _Data Analysis Using Regression and Multilevel/Hierarchical Models_ (Gelman and Hill, 2007; Cambridge University Press, New York)
 
+## Probability and Math
+
+### Bayes Theorem:
+
+* [3Blue1Brown has a lot of good lessons on YouTube](https://www.youtube.com/watch?v=HZGCoVF3YvM)
+[Example problems](https://towardsdatascience.com/bayes-theorem-101-example-solution-ff54147d6c7f)
+* [Approachable pop sci book](http://www.mcgrayne.com/the_theory_that_would_not_die__how_bayes__rule_cracked_the_enigma_code__hunted_do_107493.htm)
+
+### Discrete & Continuous Density Functions:
+
+* [Khan Academy lesson](https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/random-variables-continuous/v/probability-density-functions)
+* [Stack Exchange answers](https://math.stackexchange.com/questions/210630/what-does-the-value-of-a-probability-density-function-pdf-at-some-x-indicate)
+
 ## Degrees of Freedom:
 
 * Explanation of degrees of freedom: https://math.stackexchange.com/q/237790 
