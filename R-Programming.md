@@ -3,6 +3,7 @@
 * [Beautiful Code, Because We’re Worth It!](https://ropensci.org/blog/2024/02/22/beautiful-code/)
 * [Jenny Bryan's Advice](https://www.stat.ubc.ca/~jenny/STAT545A/block19_codeFormattingOrganization.html) (Check out her list of links under coding style)
 * [Google's R guide](https://google.github.io/styleguide/Rguide.html)
+* Karl Broman's R Resources: https://kbroman.org/Tools4RR/pages/resources.html
 
 # Start here
 
