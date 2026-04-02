@@ -14,6 +14,22 @@
     * Slightly more advanced, so this is a good one to do after the swirl tutorials. It starts with graphing and then helps you learn how to clean and manage your data all in R using tidyverse.
 * RStudio Cheatsheets: https://rstudio.com/resources/cheatsheets/
 
+## Tidyverse
+
+* Tidyverse Manifesto: https://cran.r-project.org/web/packages/tidyverse/vignettes/manifesto.html 
+* Wickham & Grolemund (2016). _R for Data Science_ (http://r4ds.had.co.nz/)
+* Wright C, Ellis S, Hicks S, Peng RD (2021). _Tidyverse Skills for Data Science in R_. Leanpub. (https://leanpub.com/tidyverseskillsdatascience) Can be downloaded for free.
+* Introduction to the tidyverse: http://www.pkimes.com/PR2019replicathon/tutorials/0b_R_tidyverse.html
+* Tidyverse Vignettes and Articles (https://www.tidyverse.org/):
+    * dplyr: https://dplyr.tidyverse.org/
+    * ggplot: https://ggplot2.tidyverse.org/
+    * tidyr: https://tidyr.tidyverse.org/
+    * readr: https://readr.tidyverse.org/
+    * purrr: https://purrr.tidyverse.org/
+    * tibble: https://tibble.tidyverse.org/
+    * stringr: https://stringr.tidyverse.org/
+    * forcats: https://forcats.tidyverse.org/
+
 ## Additional online resources:
 
 * RStudio Education https://education.rstudio.com/
