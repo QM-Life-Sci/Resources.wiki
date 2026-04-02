@@ -29,6 +29,12 @@
 * [Khan Academy lesson](https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/random-variables-continuous/v/probability-density-functions)
 * [Stack Exchange answers](https://math.stackexchange.com/questions/210630/what-does-the-value-of-a-probability-density-function-pdf-at-some-x-indicate)
 
+## A Ladder of Transformation
+
+* [The rule of the bulge](https://zief0002.github.io/bespectacled-antelope/notes/09-rule-of-the-bulge.html)
+
+![A Ladder of Transformations](https://zief0002.github.io/bespectacled-antelope/notes/figs/ladder-of-transformations.png)
+
 ## Degrees of Freedom:
 
 * Explanation of degrees of freedom: https://math.stackexchange.com/q/237790 
