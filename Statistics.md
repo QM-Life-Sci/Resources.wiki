@@ -16,12 +16,6 @@
 * _Modern Applied Statistics with S_ (Venables and Ripley 2003; 4th edition. Springer, New York.)
 * _Data Analysis Using Regression and Multilevel/Hierarchical Models_ (Gelman and Hill, 2007; Cambridge University Press, New York)
 
-## Bayesian:
-
-* _Statistical Rethinking: A Bayesian Course with Examples in R and Stan_ (McElreath, 2015; Chapman and Hall/CRC, Boca Raton, FL)
-* _Doing Bayesian Data Analysis: a Tutorial with R, JAGS, and Stan_ (Kruschke, 2015; Academic Press, Boston, MA.)
-* _Bayesian Data Analysis_ (Gelman, et al., 2014; Chapman & Hall/CRC, Boca Raton, FL)
-
 ## Degrees of Freedom:
 
 * Explanation of degrees of freedom: https://math.stackexchange.com/q/237790 
