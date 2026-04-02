@@ -4,5 +4,6 @@
 * [[Data Visualization]]
 * [[Statistics]]
 * [[R Programming]]
-* [[Advanced Markdown (manuscripts, presentations, websites, CVs)]]
+* [[Advanced R/Quarto Markdown (manuscripts, presentations, websites, CVs)]]
 * [[Git and Github]]
+* [[Machine Learning]]
