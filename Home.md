@@ -3,6 +3,7 @@
 * [[Data Processing and Wrangling]]
 * [[Data Visualization]]
 * [[Statistics]]
+* [[Bayesian Inference]]
 * [[R Programming]]
 * [[Advanced R/Quarto Markdown (manuscripts, presentations, websites, CVs)]]
 * [[Git and Github]]
