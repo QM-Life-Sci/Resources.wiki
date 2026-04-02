@@ -25,21 +25,23 @@
 
 # Figure Theme
 
-`fig_theme <- list(`
-  `theme(axis.text = element_text(size = 8),`
-        `strip.text.x = element_text(size = 8),`
-        `strip.text.y = element_text(size = 7),`
-        `legend.position = "bottom",`
-        `legend.text = element_text(size = 8),`
-        `legend.title = element_text(size = 8, face = "bold"),`
-        `axis.title = element_text(size = 8, face = "bold"),`
-        `plot.title = element_text(size = 9, face = "bold"),`
-        `legend.key.size = unit(0.70, 'lines')),`
-  `guides(colour = guide_legend(override.aes = list(alpha = 1, size = 2),`
-                               `reverse = TRUE,`
-                               `nrow = 6),`
-         `shape = guide_legend(override.aes = list(alpha = 1, size = 2)))`
-`)`
+```
+fig_theme <- list(
+  theme(axis.text = element_text(size = 8),
+        strip.text.x = element_text(size = 8),
+        strip.text.y = element_text(size = 7),
+        legend.position = "bottom",
+        legend.text = element_text(size = 8),
+        legend.title = element_text(size = 8, face = "bold"),
+        axis.title = element_text(size = 8, face = "bold"),
+        plot.title = element_text(size = 9, face = "bold"),
+        legend.key.size = unit(0.70, 'lines')),
+  guides(colour = guide_legend(override.aes = list(alpha = 1, size = 2),
+                               reverse = TRUE,
+                               nrow = 6),
+         shape = guide_legend(override.aes = list(alpha = 1, size = 2)))
+)
+```
 
 # Palettes
 
