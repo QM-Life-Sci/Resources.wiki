@@ -8,4 +8,52 @@
 * Jager, L. R., and J. T. Leek. 2014. An estimate of the science-wise false discovery rate and application to the top medical literature. Biostatistics 15:1–12. https://academic.oup.com/biostatistics/article-abstract/15/1/1/244509 
 * Leek, J. T., and R. D. Peng. 2015. P values are just the tip of the iceberg. Nature 520:612–612. https://www.nature.com/articles/520612a
 
+# Sums of Squares, Multilevel Models, what-have-you
+
+## Maximum Likelihood: REML vs. ML
+
+* https://stats.stackexchange.com/q/48671/597
+
+## Maximum Likelihood vs. Bayesian Estimates
+
+* https://stats.stackexchange.com/questions/74082/what-is-the-difference-in-bayesian-estimate-and-maximum-likelihood-estimate 
+
+## Power with Interaction Terms
+
+* Wahlsten, D. 1990. Insensitivity of the Analysis of Variance to Heredity-Environment Interaction. Behav. Brain Sci. 13:109–120. https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/insensitivity-of-the-analysis-of-variance-to-heredityenvironment-interaction/E76106A51972E1B4DC6E6907B5590F5D  
+
+## Sums of squares controversy
+
+* http://stats.stackexchange.com/q/60362/597
+
+
+# Multilevel Models
+
+## Approachable:
+
+* Bolker B. 2009. Learning hierarchical models: advice for the rest of us. Ecol Appl 19:588–592. https://esajournals.onlinelibrary.wiley.com/doi/10.1890/08-0639.1 
+* Bolker BM, Brooks M, Clark CJ, Geange S, Poulsen J, Stevens M, White J. 2009. Generalized linear mixed models: a practical guide for ecology and evolution. Trends Ecol Evol 24:127–135. https://www.cell.com/trends/ecology-evolution/abstract/S0169-5347(09)00019-6
+* Zuur AF, Ieno EN, Walker N, Saveliev AA, Smith GM. 2009. Mixed effects models and extensions in ecology with R.
+    * Takes a very old fashioned view of model selection.
+
+## Bayesian:
+
+* McElreath R. 2020. Statistical Rethinking: A Bayesian Course with Examples in R and Stan. 2nd ed.
+
+## MCMC:
+
+* Hadfield JD. 2010. MCMC Methods for Multi-response Generalized Linear Mixed Models: The MCMCglmm R Package. J Stat Softw 33:1–22. https://www.jstatsoft.org/article/view/v033i02/0 
+
+## Technical:
+
+* Pinheiro JC, Bates DM. 2000. Mixed-effects Models in S and S-PLUS. Springer.
+    * Description and usage of the nlme package
+
+# Repeatability and Intraclass Correlation
+
+* Hurlbert S. 1984. Pseudoreplication and the design of ecological field experiments. Ecol Monogr 54:187–211. https://www.jstor.org/stable/1942661 
+* Lessells, C. M., and P. T. Boag. 1987. Unrepeatable repeatabilities: a common mistake. Auk 104:116–121. https://academic.oup.com/auk/article-abstract/104/1/116/5183692 
+* Wolak, M. E., D. J. Fairbairn, and Y. R. Paulsen. 2011. Guidelines for estimating repeatability. Methods Ecol. Evol. 3:129–137. https://besjournals.onlinelibrary.wiley.com/doi/10.1111/j.2041-210X.2011.00125.x 
+
+
 
