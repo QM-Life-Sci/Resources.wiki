@@ -1,1 +1,1 @@
-Welcome to the Resources wiki!
+[[Quantitative-Methods-Resources]]
