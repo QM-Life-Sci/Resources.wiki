@@ -1,3 +1,36 @@
+# Introductory Materials
+
+## Gentle:
+
+* https://learningstatisticswithr.com/ 
+* https://cran.r-project.org/web/packages/Biostatistics/vignettes/Biostatistics.html 
+* _Analysis of Biological Data_ (Whitlock and Schluter 2014; 2nd Edition. Roberts and Company Publishers, Greenwood Village, Colorado.)
+* _The Statistical Sleuth: A Course in Methods of Data Analysis_. (Ramsey and Schafer 2012; 3rd edition. Cengage Learning, Boston, MA.)
+* _Statistics: An Introduction Using R_ (Crawley 2005; John Wiley & Sons, Ltd., Chichester, West Sussex, United Kingdom)
+* _Introduction to the Practice of Statistics_ (Moore et al. 2010; 7th edition. W. H. Freeman, New York)
+
+## Advanced:
+
+* _Biostatistical Analysis_ (Zar 2009; 5th edition. Pearson, Upper Saddle River, N.J.)
+* _Biometry_ (Sokal and Rohlf 2011; 4th edition. W. H. Freeman, New York)
+* _Modern Applied Statistics with S_ (Venables and Ripley 2003; 4th edition. Springer, New York.)
+* _Data Analysis Using Regression and Multilevel/Hierarchical Models_ (Gelman and Hill, 2007; Cambridge University Press, New York)
+
+## Bayesian:
+
+* _Statistical Rethinking: A Bayesian Course with Examples in R and Stan_ (McElreath, 2015; Chapman and Hall/CRC, Boca Raton, FL)
+* _Doing Bayesian Data Analysis: a Tutorial with R, JAGS, and Stan_ (Kruschke, 2015; Academic Press, Boston, MA.)
+* _Bayesian Data Analysis_ (Gelman, et al., 2014; Chapman & Hall/CRC, Boca Raton, FL)
+
+## Degrees of Freedom:
+
+* Explanation of degrees of freedom: https://math.stackexchange.com/q/237790 
+
+## Confidence Intervals
+
+* Hoekstra, R., R. D. Morey, J. N. Rouder, and E.-J. Wagenmakers. 10/2014. Robust misinterpretation of confidence intervals. Psychon. Bull. Rev. 21:1157–1164. https://link.springer.com/article/10.3758/s13423-013-0572-3
+* Morey, R. D., R. Hoekstra, J. N. Rouder, M. D. Lee, and E.-J. Wagenmakers. 2016. The fallacy of placing confidence in confidence intervals. Psychon. Bull. Rev. 23:103–123. https://link.springer.com/article/10.3758/s13423-015-0947-8 
+
 # Additional Hypothesis Testing Readings
 
 * Ioannidis, J. P. A. 2005. Why most published research findings are false. PLoS Med. 2:e124. https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124
