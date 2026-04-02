@@ -7,6 +7,7 @@
 
 # Start here
 
+* Installing R and RStudio: [[Installations]]
 * Swirl, interactive learning in R:[ http://swirlstats.com/students.html](http://swirlstats.com/students.html)
     * Includes help on installing R and Rstudio
     *Work through several of the tutorials.
