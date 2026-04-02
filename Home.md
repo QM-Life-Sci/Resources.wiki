@@ -4,3 +4,4 @@
 * [[Statistics]]
 * [[R Programming]]
 * [[Advanced Markdown (manuscripts, presentations, websites, CVs)]]
+* [[Git and Github]]
