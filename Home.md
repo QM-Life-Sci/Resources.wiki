@@ -1,3 +1,4 @@
+* [[Installations]]
 * [[Reproducible Research]]
 * [[Data Processing and Wrangling]]
 * [[Data Visualization]]
