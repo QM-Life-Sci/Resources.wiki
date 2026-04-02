@@ -31,7 +31,7 @@
 
 ## A Ladder of Transformation
 
-* [The rule of the bulge](https://zief0002.github.io/bespectacled-antelope/notes/09-rule-of-the-bulge.html)
+* [The rule of the bulge](https://zief0002.github.io/bespectacled-antelope/notes/09-rule-of-the-bulge.html): "The Rule of the Bulge is a technique introduced by John Tukey and Frederick Mosteller for “straightening” data to better meet the assumption of linearity."
 
 ![A Ladder of Transformations](https://zief0002.github.io/bespectacled-antelope/notes/figs/ladder-of-transformations.png)
 
