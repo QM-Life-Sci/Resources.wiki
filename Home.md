@@ -1,4 +1,5 @@
 * [[Installations]]
+* [[Getting-Started-with-R-RStudio-and-Statistics]]
 * [[Reproducible Research]]
 * [[Data Processing and Wrangling]]
 * [[Data Visualization]]
