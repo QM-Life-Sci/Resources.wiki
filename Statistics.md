@@ -77,6 +77,7 @@
 
 ## Approachable:
 
+* [Michael Clark's Introduction to Mixed Models in R](https://m-clark.github.io/mixed-models-with-R/)
 * Bolker B. 2009. Learning hierarchical models: advice for the rest of us. Ecol Appl 19:588–592. https://esajournals.onlinelibrary.wiley.com/doi/10.1890/08-0639.1 
 * Bolker BM, Brooks M, Clark CJ, Geange S, Poulsen J, Stevens M, White J. 2009. Generalized linear mixed models: a practical guide for ecology and evolution. Trends Ecol Evol 24:127–135. https://www.cell.com/trends/ecology-evolution/abstract/S0169-5347(09)00019-6
 * Zuur AF, Ieno EN, Walker N, Saveliev AA, Smith GM. 2009. Mixed effects models and extensions in ecology with R.
